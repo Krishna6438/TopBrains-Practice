@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("preorder")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+896bcab6ddc5cac16cbc59175bebb1f05bd77777")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0e084f8e208aedfdf7b39b824fca8003e285bfb")]
 [assembly: System.Reflection.AssemblyProductAttribute("preorder")]
 [assembly: System.Reflection.AssemblyTitleAttribute("preorder")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

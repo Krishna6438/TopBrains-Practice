@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("insertnode")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+896bcab6ddc5cac16cbc59175bebb1f05bd77777")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0e084f8e208aedfdf7b39b824fca8003e285bfb")]
 [assembly: System.Reflection.AssemblyProductAttribute("insertnode")]
 [assembly: System.Reflection.AssemblyTitleAttribute("insertnode")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
